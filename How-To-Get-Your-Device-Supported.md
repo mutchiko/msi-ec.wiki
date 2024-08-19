@@ -38,9 +38,9 @@ https://rweverything.com/download/ ![Screenshot_20240815_140755](https://github.
 ![Screenshot (15)](https://github.com/user-attachments/assets/286d47e7-e4ec-4c2f-8041-356ab66ddfa4)
 
 9. Here you should see a table of all the values your Embedded Chip
-has in its memory.
-
-The values you see can be changed manually (by writing to them),<br/> DO NOT DO THAT: writing the wrong the values to the wrong address might brick the laptop completely and EC/BIOS RESET CAN'T FIX THAT!<br/>
+has in its memory. \
+The values you see can be changed manually (by writing to them), \
+DO NOT DO THAT: writing the wrong the values to the wrong address might brick the laptop completely and EC/BIOS RESET CAN'T FIX THAT!<br/>
 ![Screenshot (19)](https://github.com/user-attachments/assets/851568a7-9225-4f95-880a-6466af71ed9d)
 
 
