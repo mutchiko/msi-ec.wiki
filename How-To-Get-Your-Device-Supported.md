@@ -40,10 +40,9 @@ https://rweverything.com/download/ ![Screenshot_20240815_140755](https://github.
 9. Here you should see a table of all the values your Embedded Chip
 has in its memory.
 
-The values you see can be changed
-manually (by writing to them), DO NOT DO THAT: writing the wrong the values to the wrong address might brick the laptop completely and EC/BIOS RESET CAN'T FIX THAT.
+The values you see can be changed manually (by writing to them),<br/> DO NOT DO THAT: writing the wrong the values to the wrong address might brick the laptop completely and EC/BIOS RESET CAN'T FIX THAT!<br/>
+![Screenshot (19)](https://github.com/user-attachments/assets/851568a7-9225-4f95-880a-6466af71ed9d)
 
-![Screenshot (19)](https://github.com/user-attachments/assets/abdd5cd8-9d16-4f35-9167-68870740ee51)
 
 10. Change the reading speed to 500-600ms,
 this makes it easier to see how the
