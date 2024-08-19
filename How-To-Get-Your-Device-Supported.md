@@ -73,6 +73,8 @@ for EACH user scenario so you can report it.
 
 ### Linux method
 
+***
+
 This method has limited results compared to the Windows method, because most
 MSI laptop features are tied to software toggles that can be only found in their apps
 installed on windows.
